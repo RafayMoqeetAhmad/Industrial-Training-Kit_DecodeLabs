@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DecodeLabs – Build the Future. Full Stack Development internship platform." />
+  <title>DecodeLabs | Build the Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#top" class="nav-logo" aria-label="DecodeLabs Home">
+        <span class="logo-icon">&#9670;</span>
+        <span class="logo-text">DecodeLabs</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu" role="list">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#pillars" class="nav-link">Pillars</a></li>
+        <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Join Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="about" aria-label="Hero section">
+      <div class="hero-content">
+        <p class="hero-badge">Batch 2026 &middot; Powered by DecodeLabs</p>
+        <h1 class="hero-heading">Build the <span class="accent">Future.</span></h1>
+        <p class="hero-sub">Step into the role of a Full Stack Developer. Master responsive frontends using pure HTML, CSS &amp; JavaScript — no shortcuts, no frameworks. Just fundamentals.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Start Project 1</a>
+          <a href="#roadmap" class="btn btn-outline">View Roadmap</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="blueprint-card">
+          <div class="bp-row bp-header"></div>
+          <div class="bp-row bp-nav"></div>
+          <div class="bp-body">
+            <div class="bp-sidebar"></div>
+            <div class="bp-main">
+              <div class="bp-block"></div>
+              <div class="bp-block short"></div>
+              <div class="bp-grid">
+                <div class="bp-tile"></div>
+                <div class="bp-tile"></div>
+                <div class="bp-tile"></div>
+              </div>
+            </div>
+          </div>
+          <div class="bp-row bp-footer"></div>
+          <span class="bp-label top">1920px</span>
+          <span class="bp-label left">1080px</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECT CARD ===== -->
+    <section class="section" id="projects" aria-labelledby="proj-heading">
+      <div class="container">
+        <h2 id="proj-heading" class="section-title">Project 1: Responsive Frontend Interface</h2>
+        <p class="section-sub">Your first milestone — prove you can craft adaptive, user-friendly layouts that work on any screen.</p>
+
+        <div class="project-grid">
+          <article class="project-card featured" aria-label="Project 1 overview">
+            <div class="card-badge">Mandatory</div>
+            <h3>The Responsive Architecture</h3>
+            <p>Create a fully responsive web interface using semantic HTML5, CSS Grid, Flexbox, and vanilla JavaScript. No Bootstrap. No Tailwind. Pure craft.</p>
+            <ul class="card-list" role="list">
+              <li>&#10003; Semantic HTML5 landmarks</li>
+              <li>&#10003; Mobile-first responsive layout</li>
+              <li>&#10003; CSS Grid + Flexbox</li>
+              <li>&#10003; Clean, accessible UI</li>
+              <li>&#10003; Basic JS interactivity</li>
+            </ul>
+            <a href="#pillars" class="btn btn-primary">See the Pillars</a>
+          </article>
+
+          <div class="info-stack">
+            <article class="info-card" aria-label="Goal">
+              <div class="info-icon">&#127919;</div>
+              <h4>Goal</h4>
+              <p>Responsive frontend for a simple web application — all screens, all sizes.</p>
+            </article>
+            <article class="info-card" aria-label="Skills">
+              <div class="info-icon">&#128295;</div>
+              <h4>Key Skills</h4>
+              <p>Frontend development, responsive design, UI fundamentals.</p>
+            </article>
+            <article class="info-card highlight" aria-label="Mandate">
+              <div class="info-icon">&#9888;</div>
+              <h4>The Mandate</h4>
+              <p>No frameworks. Master the fundamentals first.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== THREE PILLARS ===== -->
+    <section class="section pillars-section" id="pillars" aria-labelledby="pillars-heading">
+      <div class="container">
+        <h2 id="pillars-heading" class="section-title light">The Three Pillars</h2>
+        <p class="section-sub light">A strategic framework for building your interface with purpose.</p>
+
+        <div class="pillars-grid">
+          <article class="pillar-card" aria-label="Pillar 1: Strategy">
+            <div class="pillar-number">01</div>
+            <h3>Strategy &amp; Blueprint</h3>
+            <p class="pillar-desc">Use Empathy Maps to uncover user pain points. We don't guess — we research.</p>
+            <ul class="pillar-list" role="list">
+              <li><strong>Research</strong> – Empathy maps &amp; user pain points</li>
+              <li><strong>Wireframing</strong> – Low-fidelity, grayscale, hierarchy-first</li>
+              <li><strong>Golden Rule</strong> – If it doesn't work in grayscale, color won't fix it</li>
+              <li><strong>Tools</strong> – Visily, Balsamiq, or Pen &amp; Paper</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card" aria-label="Pillar 2: Visual Design">
+            <div class="pillar-number">02</div>
+            <h3>Visual Design &amp; 2025 Aesthetics</h3>
+            <p class="pillar-desc">Warm, grounded design language. Shift from sterile tech to authentic human connection.</p>
+            <div class="palette">
+              <div class="swatch" style="background:#A5856E;" aria-label="Mocha Mousse">
+                <span>Mocha Mousse</span>
+                <code>#A5856E</code>
+              </div>
+              <div class="swatch" style="background:#A0D4E0; color:#333;" aria-label="Ethereal Blue">
+                <span>Ethereal Blue</span>
+                <code>#A0D4E0</code>
+              </div>
+              <div class="swatch" style="background:#F2F0EA; color:#333;" aria-label="Moonlit Grey">
+                <span>Moonlit Grey</span>
+                <code>#F2F0EA</code>
+              </div>
+            </div>
+            <p class="pillar-note">Typography: Montserrat (headlines) + Roboto (body). Max 2 families, 3 weights.</p>
+          </article>
+
+          <article class="pillar-card" aria-label="Pillar 3: Implementation">
+            <div class="pillar-number">03</div>
+            <h3>Implementation &amp; The Framework</h3>
+            <p class="pillar-desc">Semantic HTML5 is the bedrock. CSS Grid for macro layouts, Flexbox for components.</p>
+            <div class="impl-grid">
+              <div class="impl-item">
+                <strong>HTML5</strong>
+                <p>Semantic landmarks — header, nav, main, article, footer</p>
+              </div>
+              <div class="impl-item">
+                <strong>CSS Grid</strong>
+                <p>Whole page structure — the 2D floor plan</p>
+              </div>
+              <div class="impl-item">
+                <strong>Flexbox</strong>
+                <p>Micro components — nav bars, cards, buttons</p>
+              </div>
+              <div class="impl-item">
+                <strong>Mobile First</strong>
+                <p>Single column → 768px tablet → 1024px desktop</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TOOLKIT ===== -->
+    <section class="section" id="toolkit" aria-labelledby="toolkit-heading">
+      <div class="container">
+        <h2 id="toolkit-heading" class="section-title">Your Raw Materials</h2>
+        <p class="section-sub">Three tools. Infinite possibilities. Master these before touching any framework.</p>
+
+        <div class="toolkit-grid">
+          <article class="toolkit-card" aria-label="HTML5">
+            <div class="toolkit-icon html-icon" aria-hidden="true">&#60;/&#62;</div>
+            <h3>HTML5: The Infrastructure</h3>
+            <p>Semantic landmarks and structural meaning. Not just divs — the right element for the right job.</p>
+          </article>
+          <article class="toolkit-card" aria-label="CSS3">
+            <div class="toolkit-icon css-icon" aria-hidden="true">&#123;&#125;</div>
+            <h3>CSS3: The Skin</h3>
+            <p>Responsive styling using Grid, Flexbox, and Container Queries. Fluid typography with clamp().</p>
+          </article>
+          <article class="toolkit-card" aria-label="JavaScript">
+            <div class="toolkit-icon js-icon" aria-hidden="true">JS</div>
+            <h3>JavaScript: The Logic</h3>
+            <p>Basic state management and interactive functionality. Clean, purposeful, minimal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ROADMAP ===== -->
+    <section class="section roadmap-section" id="roadmap" aria-labelledby="roadmap-heading">
+      <div class="container">
+        <h2 id="roadmap-heading" class="section-title">Execution Roadmap</h2>
+        <p class="section-sub">Six phases from idea to launch-ready interface.</p>
+
+        <ol class="roadmap" aria-label="Project execution phases">
+          <li class="roadmap-step" aria-label="Phase 1: Discovery">
+            <div class="step-number" aria-hidden="true">1</div>
+            <div class="step-content">
+              <h4>Discovery</h4>
+              <p>Define "How Might We" — frame the problem before touching code.</p>
+            </div>
+          </li>
+          <li class="roadmap-step" aria-label="Phase 2: Wireframe">
+            <div class="step-number" aria-hidden="true">2</div>
+            <div class="step-content">
+              <h4>Wireframe</h4>
+              <p>Grayscale, mobile-first layouts. Hierarchy and flow over aesthetics.</p>
+            </div>
+          </li>
+          <li class="roadmap-step" aria-label="Phase 3: Semantics">
+            <div class="step-number" aria-hidden="true">3</div>
+            <div class="step-content">
+              <h4>Semantics</h4>
+              <p>Write proper HTML5 landmarks. Structure the content for AI and accessibility.</p>
+            </div>
+          </li>
+          <li class="roadmap-step" aria-label="Phase 4: Style">
+            <div class="step-number" aria-hidden="true">4</div>
+            <div class="step-content">
+              <h4>Style</h4>
+              <p>Apply CSS Grid/Flex and the 2025 color palette. Fluid typography with clamp().</p>
+            </div>
+          </li>
+          <li class="roadmap-step" aria-label="Phase 5: Logic">
+            <div class="step-number" aria-hidden="true">5</div>
+            <div class="step-content">
+              <h4>Logic</h4>
+              <p>Add state management and interactivity with vanilla JavaScript.</p>
+            </div>
+          </li>
+          <li class="roadmap-step" aria-label="Phase 6: Audit">
+            <div class="step-number" aria-hidden="true">6</div>
+            <div class="step-content">
+              <h4>Audit</h4>
+              <p>Run LCP/CLS checks and accessibility audit. Ship only quality-verified work.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== QUALIFICATION ===== -->
+    <section class="section qual-section" aria-labelledby="qual-heading">
+      <div class="container">
+        <h2 id="qual-heading" class="section-title light">Earn Your Badge</h2>
+        <div class="qual-grid">
+          <article class="qual-card" aria-label="Requirement">
+            <div class="qual-icon">&#128274;</div>
+            <h4>Requirement</h4>
+            <p>Complete Project 1 to unlock future projects for the following week.</p>
+          </article>
+          <article class="qual-card" aria-label="Standard">
+            <div class="qual-icon">&#9989;</div>
+            <h4>Standard</h4>
+            <p>All projects must be verified for quality before submission is accepted.</p>
+          </article>
+          <article class="qual-card" aria-label="Mandatory">
+            <div class="qual-icon">&#128681;</div>
+            <h4>Mandatory</h4>
+            <p>Project 1 is the essential start for every intern. No exceptions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER / CONTACT ===== -->
+  <footer class="site-footer" id="contact" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="nav-logo" aria-label="DecodeLabs">
+            <span class="logo-icon">&#9670;</span>
+            <span class="logo-text">DecodeLabs</span>
+          </a>
+          <p>Full Stack Development Training. Batch 2026.</p>
+          <p class="footer-tagline">You Are The Architect.<br>Your code determines who has access to information.</p>
+        </div>
+        <nav aria-label="Footer navigation" class="footer-nav">
+          <h4>Quick Links</h4>
+          <ul role="list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Project 1</a></li>
+            <li><a href="#pillars">Pillars</a></li>
+            <li><a href="#roadmap">Roadmap</a></li>
+          </ul>
+        </nav>
+        <address class="footer-contact">
+          <h4>Contact</h4>
+          <p><a href="tel:+918933006408">+91 89330 06408</a></p>
+          <p><a href="mailto:decodelabs.tech@gmail.com">decodelabs.tech@gmail.com</a></p>
+          <p><a href="https://www.decodelabs.tech" target="_blank" rel="noopener">www.decodelabs.tech</a></p>
+          <p>Greater Lucknow, India</p>
+        </address>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 DecodeLabs. All rights reserved.</p>
+        <p>Built with pure HTML, CSS &amp; JavaScript &mdash; no frameworks.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
